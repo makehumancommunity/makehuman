@@ -1,14 +1,14 @@
 # MakeHuman theme for Qt
 version 1.2.0
 creator Jonas Hauquier
-color clear 0.3 0.3 0.3
-color grid 0.4 0.4 0.4
-color subgrid 0.33 0.33 0.33
+color clear 0.12 0.19 0.27
+color grid 0.31 0.42 0.54
+color subgrid 0.22 0.31 0.42
 
-color bgbottomleft 0.101 0.101 0.101
-color bgbottomright 0.101 0.101 0.101
-color bgtopleft 0.312 0.312 0.312
-color bgtopright 0.312 0.312 0.312
+color bgbottomleft 0.08 0.12 0.18
+color bgbottomright 0.08 0.12 0.18
+color bgtopleft 0.20 0.30 0.42
+color bgtopright 0.20 0.30 0.42
 
 logwindow_color DEBUG yellow
 logwindow_color NOTICE lightblue
