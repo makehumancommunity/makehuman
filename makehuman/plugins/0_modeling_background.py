@@ -629,7 +629,7 @@ def load(app):
     category = app.getCategory('Utilities')
     bgSettings = TextureProjectionView(category, bgChooser)
     bgSettings.sortOrder = 1.5
-    #category.addTask(bgSettings)
+    category.addTask(bgSettings)
 
     gui3d.app.addLoadHandler('background', bgChooser.loadHandler)
     gui3d.app.addSaveHandler(bgChooser.saveHandler)
